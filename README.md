@@ -119,4 +119,10 @@ affiliated with any game or publisher.
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). The Land of Errors name and logo are not covered by this repository's MIT licence.
+
+Security issues: see [SECURITY.md](SECURITY.md).
+
+---
+
+a Land of Errors project (https://landoferrors.com)
