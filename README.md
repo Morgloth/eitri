@@ -119,7 +119,14 @@ affiliated with any game or publisher.
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). The Land of Errors name and logo are not covered by this repository's MIT licence.
+Copyright (C) 2026 Morgloth. AGPL-3.0-only, see [LICENSE](LICENSE): free to use, change and share. If you pass on a changed
+version, or run one as a website for others, share its source under the same licence.
+
+I put this out for free, for anybody. Use it, change it, share it. If you build on it, please keep that free as well,
+and please don't sell it as it is. Credit is nice, but not required beyond the notices the licence asks to keep.
+
+The paragraph above is a request; the licence is what counts. Versions up to 2026-12-31 were released under the MIT licence.
+The Land of Errors name and logo are not covered by this repository's licence.
 
 Security issues: see [SECURITY.md](SECURITY.md).
 

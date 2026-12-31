@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 Morgloth. SPDX-License-Identifier: AGPL-3.0-only
 """Eitri: a self-hosted save library and editor for single-player games.
 
     python3 eitri.py [--saves-dir DIR] [--host 127.0.0.1] [--port 8640] [--offline]
